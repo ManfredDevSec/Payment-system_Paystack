@@ -1,0 +1,11 @@
+asgiref==3.8.1
+certifi==2025.6.15
+charset-normalizer==3.4.2
+Django==5.0.7
+django-jazzmin==3.0.0
+idna==3.10
+python-decouple==3.8
+requests==2.32.4
+sqlparse==0.5.0
+tzdata==2024.1
+urllib3==2.5.0
